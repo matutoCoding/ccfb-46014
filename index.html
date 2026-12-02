@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>住宅日照分析系统 · WebGL2</title>
+    <link rel="stylesheet" href="./src/ui/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">☀</span>
+          <div>
+            <div class="brand-title">住宅日照分析</div>
+            <div class="brand-sub">WebGL2 · 大寒日满窗审查</div>
+          </div>
+        </div>
+        <nav id="nav" class="nav"></nav>
+        <div class="sidebar-foot">
+          <div id="project-chip" class="project-chip">未打开项目</div>
+        </div>
+      </aside>
+      <main class="content">
+        <header class="topbar">
+          <h1 id="page-title">项目</h1>
+          <div id="topbar-actions" class="topbar-actions"></div>
+        </header>
+        <section id="page" class="page"></section>
+      </main>
+    </div>
+    <div id="toast" class="toast" hidden></div>
+    <script type="module" src="./src/ui/main.ts"></script>
+  </body>
+</html>
